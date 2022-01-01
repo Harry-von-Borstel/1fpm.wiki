@@ -1,1 +1,1 @@
-Welcome to the 1fpm wiki!
+See [README](../../blob/main/README.md)
