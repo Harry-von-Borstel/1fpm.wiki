@@ -1,1 +1,1 @@
-See [README](../../blob/main/README.md)
+See [README](../blob/main/README.md)
